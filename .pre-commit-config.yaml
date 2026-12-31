@@ -35,6 +35,6 @@ repos:
         files: '\.go$|go\.(mod|sum)$'
         pass_filenames: false
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: d0bc12378d4f1619265f64726c5726f2c072a7ed  # frozen: v1.16.0
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8  # frozen: v1.33.1
     hooks:
       - id: zizmor
